@@ -10,53 +10,10 @@ A Django REST API that calculates the most **cost-effective fueling strategy** f
 ```
 GET /api/health/
 ```
-```json
-{
-  "status": "ok",
-  "stations_loaded": 8151
-}
-```
 
 **Route with Fuel Stops**
 ```
 GET /api/route/?start=Los Angeles, CA&end=New York, NY
-```
-```json
-{
-  "route": {
-    "start": "Los Angeles, CA",
-    "end": "New York, NY",
-    "distance_miles": 2789.4,
-    "duration_hours": 38.5,
-    "geometry_route": { "type": "LineString", "coordinates": [ "..." ] },
-    "bbox": [-118.24, 34.05, -74.01, 40.71]
-  },
-  "fuel_plan": {
-    "stops": [
-      {
-        "order": 1,
-        "name": "LOVES TRAVEL STOP #623",
-        "address": "I-40, EXIT 81",
-        "city": "Kingman",
-        "state": "AZ",
-        "price_per_gallon": 3.099,
-        "gallons_purchased": 50.0,
-        "cost_at_stop": 154.95,
-        "miles_from_route": 1.2,
-        "latitude": 35.19,
-        "longitude": -114.03,
-        "mile_marker": 312.5
-      }
-    ],
-    "total_fuel_cost": 840.27,
-    "total_gallons": 278.94,
-    "total_miles": 2789.4,
-    "vehicle_range_miles": 500,
-    "mpg": 10
-  },
-  "map_url": "https://www.openstreetmap.org/export/embed.html?bbox=...&layer=mapnik",
-  "elapsed_ms": 312
-}
 ```
 
 ---
