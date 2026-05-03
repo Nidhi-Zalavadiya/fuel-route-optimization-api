@@ -1,0 +1,10 @@
+﻿# Environment
+.env
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+db.sqlite3
+*.csv
